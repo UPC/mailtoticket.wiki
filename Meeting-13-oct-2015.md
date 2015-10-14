@@ -10,4 +10,4 @@ Després de valorar si seria interessant instrumentar el projecte com un servei 
 
 Una part molt important és fer una bona anàlisi dels diferents casos d'ús i dels fluxos de treball de les unitats que utilitzen instàncies de GN6. Aquesta anàlisi segurament es durà a terme en el marc del programa Nexus 24.
 
-Finalment es descobreix que un cas d'ús molt interessant seria disposar d'una cua de moderació de tiquets potencials, que serien validats per algú abans de ser acceptats com a tiquets nous. Això serviria per filtrar spam i canalitzar correus cap a d'altres eines (per exemple, instàncies osTicket).
+Finalment es descobreix que un cas d'ús molt interessant seria disposar d'una cua de moderació de tiquets potencials, que serien validats per algú abans de ser acceptats com a tiquets nous. Això serviria per filtrar spam i canalitzar correus cap a d'altres eines d'atenció i suport.
