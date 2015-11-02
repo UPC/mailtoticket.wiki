@@ -13,7 +13,7 @@ I que tenim 2 adreces de mail que van a la mateixa bústia gestionada per Mailto
 
 Anem a veure quines opcions tenim per classificar automàticament els tickets.
 
-h2.En funció de qui reenvia el mail
+h2. En funció de qui reenvia el mail
 
 Suposem que ens arribem molts mails a la nostra bustia personal (perico.palores@upc.edu) i que volem que aquests mails acabin creats com a ticket. Una forma de fer-ho es redirigint els mails a una bústia gestionada per Mailtoticket.
 
