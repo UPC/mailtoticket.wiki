@@ -8,8 +8,8 @@ Suposem que tenim una instància de gn6 amb els següents equips
 
 I que tenim 2 adreces de mail que van a la mateixa bústia gestionada per Mailtoticket
 
-suport@unitat.upc.edu
-reserves@unitat.upc.edu
+* suport@unitat.upc.edu
+* reserves@unitat.upc.edu
 
 Anem a veure quines opcions tenim per classificar automàticament els tickets.
 
