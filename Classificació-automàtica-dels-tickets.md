@@ -2,9 +2,9 @@ Encara que l'objectiu inicial del Mailtoticket no és classificar els tickets, s
 
 Suposem que tenim una instància de gn6 amb els següents equips
 
-Dispatchers:666
-Audiovisuals:111
-Reserves:222
+* Dispatchers: 666
+* Audiovisuals: 111
+* Reserves: 222
 
 I que tenim 2 adreces de mail que van a la mateixa bústia gestionada per Mailtoticket
 
