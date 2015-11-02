@@ -13,7 +13,7 @@ I que tenim 2 adreces de mail que van a la mateixa bústia gestionada per Mailto
 
 Anem a veure quines opcions tenim per classificar automàticament els tickets.
 
-h2. En funció de qui reenvia el mail
+## En funció de qui reenvia el mail
 
 Suposem que ens arribem molts mails a la nostra bustia personal (perico.palores@upc.edu) i que volem que aquests mails acabin creats com a ticket. Una forma de fer-ho es redirigint els mails a una bústia gestionada per Mailtoticket.
 
@@ -27,13 +27,13 @@ Suposem ara nosaltres som el cap de l'area d'audiovisuals. Doncs bé, ens pot in
 
 Amb aixo, el Mailtoticket, si detecta que el mail perico.palotes@upc.edu ha redirigit un mail, l'assignarà directament a l'equip 111, es a dir, Audiovisuals. El ticket es crearà a nom de la persona que originàriament havia enviat el mail.
 
-h2.En funció de qui som
+## En funció de qui som
 
 Si en comptes de redirigir un mail d'un altre usuari, n'enviem un nosaltres directament, el comportament serà exactament el mateix, pero lògicament el ticket es crearà a nom nostre.
 
 Aquest cas d'us es més dificil de trobar. Un cas podria ser "autocrearnos" un ticket.
 
-h2.En funció d'on enviem el mail
+## En funció d'on enviem el mail
 
 Si tenim més d'una adreça de correu que va a la mateixa bústia, podem fer que es crei en un equip o un altre depenent de l'adreça destí. Per exemple, podem fer que reserves@unitat.upc.edu vagi directament a l'equip Reserves.
 
