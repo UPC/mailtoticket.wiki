@@ -41,7 +41,7 @@ Si tenim més d'una adreça de correu que va a la mateixa bústia, podem fer que
     "reserves@unitat.upc.edu": {"equipResolutor":"222"},
   },
 
-h2. Resumint
+## Resumint
 
 Tota aquesta casuística es configura sempre als valors_defecte. Aixi doncs, podem tenir algo aixi:
 ```
