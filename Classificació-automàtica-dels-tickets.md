@@ -55,4 +55,4 @@ I mailtoticket ho interpretarà de la següent forma
 - Si estem redirigint un mail personal des de l'usuari perico.palotes cap a suport@unitat.upc.edu, anirà a l'equip 111
 - Si estem enviant un a suport@unitat.upc.edu mail des de reserves, anirà al 222. Si es desde perico.palotes, anirà al 111
 - Si estem enviant un mail a reserves@unitat.upc.edu, anirà al 222.
-- I si simplement enviem un mail a suport@unitat.upc.edu i desde qualsevol altre mail, es crearà a l'equip Dispatchers (666=
+- I si simplement enviem un mail a suport@unitat.upc.edu i desde qualsevol altre mail, es crearà a l'equip Dispatchers (666)
