@@ -57,6 +57,6 @@ Tota aquesta casuística es configura sempre als `valors_defecte`. Així doncs, 
 I Mailtoticket ho interpretarà de la següent forma:
 
 * Si estem redirigint un correu personal des de l'usuari perico.palotes@upc.edu cap a suport@unitat.upc.edu, anirà a l'equip resolutor 111 (**Audiovisuals**).
-* Si estem enviant un cprreu a suport@unitat.upc.edu des de reserves@unitat.upc.edu, anirà a l'equip resolutor 222 (**Reserves**). Si és des de perico.palotes@upc.edu, anirà a l'equip resolutor 111 (**Audiovisuals**).
+* Si estem enviant un correu a suport@unitat.upc.edu des de reserves@unitat.upc.edu, anirà a l'equip resolutor 222 (**Reserves**). Si és des de perico.palotes@upc.edu, anirà a l'equip resolutor 111 (**Audiovisuals**).
 * Si estem enviant un correu a reserves@unitat.upc.edu, anirà a l'equip resolutor 222 (**Reserves**).
 * I si simplement enviem un correu a suport@unitat.upc.edu des de qualsevol altre mail, es crearà a l'equip 666 (_Dispatchers_).
