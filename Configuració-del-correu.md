@@ -50,7 +50,25 @@ to "| /usr/bin/dmail +nsmail/$NOPROCESADO"
 
 # Configuració via IMAP
 
-**Nota:** Aquest exemple utilitza `fetchmail` per llegir el correu IMAP i `procmail` per processar-lo. Si us cal gestionar la bústia, ho haureu de fer amb els filtres de correu del servidor (normalment Sieve) des del vostre client de correu (podeu utilitzar el correu web de la UPC). En aquest sentit, l'exemple assumeix que el correu a processar està en una bústia diferent de la d'entrada.
+**Nota:** Aquest exemple utilitza `sieveshell` per configurar els filtres IMAP (podeu fer-ho amb el correu web de la UPC, si ho preferiu), `fetchmail` per llegir el correu IMAP i `procmail` per processar-lo.
+
+Configureu un filtre al servidor IMAP amb `sieveshell` perquè mogui les respostes dels tiquets a la carpeta _mailtoticket_ i els processats a la carpeta _processed_:
+
+```
+# Els correus processats pel mailtoticket queden arxivats.
+if exists "x-mailtoticket" {
+   fileinto "processed";
+   stop;
+}
+
+# Els comentaris de tiquets existents van directament al mailtoticket.
+if header :contains "Subject" "[Suport Unitat " {
+   fileinto "mailtoticket";
+   stop;
+}
+```
+
+**Nota:** Si voleu crear un tiquet per qualsevol correu que rebeu a la bústia d'entrada indiqueu **INBOX** com a carpeta i no configureu el filtre sieve que mou els correus entrants a la carpeta _mailtoticket_.
 
 Creeu el fitxer `~/.fetchmailrc`:
 
