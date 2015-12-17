@@ -1,0 +1,90 @@
+Hi ha dues opcions possibles: al servidor MTA o per IMAP.
+
+# Configuració al servidor MTA
+
+**Nota:** Aquest exemple utilitza `maildrop` com MDA i `dmail` per gestionar les bústies locals.
+
+Afegiu un àlias de correu amb aquesta pinta (per exemple al fitxer `~/.forward`) per l'adreça que rep el correu dels tiquets:
+
+```
+"| /usr/bin/maildrop -d ${USER}"
+```
+
+Creeu el fitxer `~/.mailfilter`:
+
+```
+MAILBOX="$HOME/nsmail"
+logfile "/tmp/maildrop.log"
+log "Inicio log maildrop"
+log $SHELL
+SHELL="/bin/bash"
+log $SHELL
+log $DEFAULT
+VERBOSE=5
+MARK=afd25dad494b9345fa2e0a34dc2aa4c11594c3e7b672f772a7fa003ad80bd09f045a170213ae2ba4f47eb8043ac61a56e44ff031a014b82f7508bc5543960138
+
+RESPALDO="Backup"
+PROCESADO="Processat"
+NOPROCESADO="INBOX"
+
+log "Copia de seguretat a $RESPALDO"
+cc "| /usr/bin/dmail +nsmail/$RESPALDO"
+
+xfilter "/path/to/mailtoticket/mailtoticket.py"
+
+log "MailToTicket executat"
+
+if (/$MARK/)
+{
+        log "Missatge processat"
+        EXITCODE=0
+        to "| /usr/bin/dmail +nsmail/$PROCESADO"
+        exception {
+                log "Error guardant el missatge a $PROCESADO"
+        }
+}
+log "El mensaje no processat"
+EXITCODE=0
+to "| /usr/bin/dmail +nsmail/$NOPROCESADO"
+```
+
+# Configuració via IMAP
+
+**Nota:** Aquest exemple utilitza `fetchmail` per llegir el correu IMAP i `procmail` per processar-lo. Si us cal gestionar la bústia, ho haureu de fer amb els filtres de correu del servidor (normalment Sieve) des del vostre client de correu (podeu utilitzar el correu web de la UPC). En aquest sentit, l'exemple assumeix que el correu a processar està en una bústia diferent de la d'entrada.
+
+Creeu el fitxer `~/.fetchmailrc`:
+
+```
+poll imap.upc.edu proto imap:
+ssl
+username  "suport.tic.unitat"
+password  "contrasenya"
+folder    "mailtoticket"
+mda       "/usr/bin/procmail -f %F"
+keep
+```
+
+Creeu el directori `~/Mail` i després el fitxer `~/.procmailrc`:
+
+```
+MAILDIR=$HOME/Mail
+LOGFILE=.procmail.log
+LOGABSTRACT=all
+VERBOSE=yes
+
+# Processem els correus de la bustia mailtoticket
+:0
+* !^x-mailtoticket: .*
+| sh $HOME/mailtoticket/mailtoticket.sh
+
+# No hauria d'arribar res per aqui, vegeu el fitxer ~/Mail/mailtoticket
+:0
+mailtoticket
+```
+
+Afegiu aquestes línies al `crontab` de l'usuari perquè s'executi el fetchmail cada 5 minuts:
+
+```
+MAILTO=mailtoticket@unitat.upc.edu
+*/5 * * * * /usr/bin/fetchmail --silent
+```
