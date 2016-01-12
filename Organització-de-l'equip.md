@@ -18,9 +18,13 @@ Metodologia
 -----------
 
 *   Planificació de l'*sprint*.
+    +   Fixar la data de tancament.
+    +   Revisió de les històries del tauler general (estimació d'abast i esforç).
+    +   Assignació de les històries al *sprint*.
+    +   Repartiment de tasques.
 *   Desenvolupament.
 *   Tancament de l'*sprint*.
-    +   Revisió les [fites tècniques](https://github.com/UPC/mailtoticket/milestones): moure issues i tancar la fita.
+    +   Revisió de les [fites tècniques](https://github.com/UPC/mailtoticket/milestones): moure issues i tancar la fita.
     +   Demostració.
     +   Retrospectiva.
 *   Anuncis.
