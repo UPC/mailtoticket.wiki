@@ -19,7 +19,7 @@ Metodologia
 
 *   Planificació de l'*sprint*.
     +   Fixar la data de tancament.
-    +   Revisió de les històries del tauler general (estimació d'abast i esforç).
+    +   Revisió de les històries del [tauler general](https://trello.com/b/X93ZND3h/mailtoticket) (estimació d'abast i esforç).
     +   Assignació de les històries al *sprint*.
     +   Repartiment de tasques.
 *   Desenvolupament.
