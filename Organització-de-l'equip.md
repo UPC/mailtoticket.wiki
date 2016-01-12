@@ -4,8 +4,9 @@ Comunicació
 *   [GitHub](https://github.com/upc/mailtoticket): Gestió de codi, correcció d'errors i documentació tècnica.
 *   [Google Drive](https://drive.google.com/drive/u/0/folders/0BzZEUtu59kGWVGRVTC1HU3hRVXc): Documentació d'usuari.
 *   [Blogger](http://mailtoticketupc.blogspot.com.es/): Informació general del projecte, anuncis i novetats.
-*   [Team List](https://mylist.upc.edu/wws/info/mailtoticket): Llista privada de coordinació de l'equip.
-*   [Fan List](https://mylist.upc.edu/wws/info/mailtoticket-fans): Llista pública de comunicació amb els fans.
+*   Llistes de correu:
+    +   [Team List](https://mylist.upc.edu/wws/info/mailtoticket): Llista privada de coordinació de l'equip.
+    +   [Fan List](https://mylist.upc.edu/wws/info/mailtoticket-fans): Llista pública de comunicació amb els fans.
 *   [Slack](https://missatgeria.slack.com/messages/mailtoticket/): Missatgeria instantània.
 *   [Trello](https://trello.com/b/X93ZND3h/mailtoticket): Planificació del projecte amb històries d'usuari en *sprints* amb fites.
     +   [Sprint 1](https://trello.com/b/X7qIiyTb/mailtoticket-sprint1): 10 desembre 2015 - finalitzat.
