@@ -7,7 +7,7 @@ Comunicació
 *   [Team List](https://mylist.upc.edu/wws/info/mailtoticket): Llista privada de coordinació de l'equip.
 *   [Fan List](https://mylist.upc.edu/wws/info/mailtoticket-fans): Llista pública de comunicació amb els fans.
 *   [Slack](https://missatgeria.slack.com/messages/mailtoticket/): Missatgeria instantània.
-*   [Trello](https://trello.com/b/X93ZND3h/mailtoticket): Planificació del projecte amb històries d'usuari en sprints.
+*   [Trello](https://trello.com/b/X93ZND3h/mailtoticket): Planificació del projecte amb històries d'usuari en *sprints* amb fites.
     +   [Sprint 1](https://trello.com/b/X7qIiyTb/mailtoticket-sprint1): 10 desembre 2015 - finalitzat.
     +   [Sprint 2](https://trello.com/b/Fj70EcJh/mailtoticket-sprint2): 11 gener 2016 - en marxa.
     +   [Sprint 3](https://trello.com/b/arhCfoBY/mailtoticket-sprint-3): 11 febrer 2016 - programat.
@@ -20,7 +20,7 @@ Metodologia
 *   Planificació de l'*sprint*.
 *   Desenvolupament.
 *   Tancament de l'*sprint*.
-    +   Revisió les fites del GitHub: moure issues i tancar la fita.
+    +   Revisió les [fites tècniques](https://github.com/UPC/mailtoticket/milestones): moure issues i tancar la fita.
     +   Demostració.
     +   Retrospectiva.
 *   Anuncis.
