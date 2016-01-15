@@ -55,14 +55,17 @@ to "| /usr/bin/dmail +nsmail/$NOPROCESADO"
 Configureu un filtre al servidor IMAP amb `sieveshell` perquè mogui les respostes dels tiquets a la carpeta _mailtoticket_ i els processats a la carpeta _processed_:
 
 ```
-# Els correus processats pel mailtoticket queden arxivats.
-if exists "x-mailtoticket" {
+# Els correus processats correctament pel mailtoticket queden arxivats.
+if header :contains "X-Mailtoticket" "afd25dad494b9345fa2e0a34dc2aa4c11594c3e7b672f772a7fa003ad80bd09f045a170213ae2ba4f47eb8043ac61a56e44ff031a014b82f7508bc5543960138" {
    fileinto "processed";
    stop;
 }
 
 # Els comentaris de tiquets existents van directament al mailtoticket.
-if header :contains "Subject" "[Suport Unitat " {
+if allof (
+  header :contains "Subject" "[Suport Unitat ",
+  not exists "X-Mailtoticket" 
+) {
    fileinto "mailtoticket";
    stop;
 }
