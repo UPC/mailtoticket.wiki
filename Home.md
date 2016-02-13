@@ -1,3 +1,11 @@
+# Introducció
+
+El projecte [MailToTicket](http://www.upc.edu/nexus24/ca/PROJECTES/hemeroteca/MailToTicket) forma part del programa [Nexus24](http://www.upc.edu/nexus24) de la Universitat Politècnica de Catalunya (UPC BarcelonaTech).
+
+# Estat del projecte
+
+_Work in Progress_
+
 Coses que permet actualment mailtoticket
 
 - Utilitzar una configuració diferent del settings_default.py amb el paràmetre -c
