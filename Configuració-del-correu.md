@@ -56,7 +56,7 @@ Configureu un filtre al servidor IMAP amb `sieveshell` perquè mogui les respost
 
 ```
 # Els correus processats correctament pel mailtoticket queden arxivats.
-if header :contains "X-Mailtoticket" "afd25dad494b9345fa2e0a34dc2aa4c11594c3e7b672f772a7fa003ad80bd09f045a170213ae2ba4f47eb8043ac61a56e44ff031a014b82f7508bc5543960138" {
+if header :contains "X-Mailtoticket" "SUCCESS" {
    fileinto "processed";
    stop;
 }
