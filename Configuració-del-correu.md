@@ -57,6 +57,11 @@ Configureu un filtre al servidor IMAP amb `sieveshell` perquè mogui les respost
 ```
 require ["fileinto"]
 
+# Backup de tot el correu que arriba fins aquí (és recomanable filtrar
+# prèviament l'spam, els virus, etc.). Podria ser útil en cas d'errors
+# no desitjats, però recordeu de purgar-lo periòdicament.
+fileinto "backup";
+
 # Els correus processats correctament pel mailtoticket queden arxivats.
 if header :contains "X-Mailtoticket" "SUCCESS" {
    fileinto "processed";
