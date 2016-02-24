@@ -82,8 +82,10 @@ username  "suport.tic.unitat"
 password  "contrasenya"
 folder    "mailtoticket"
 mda       "/usr/bin/procmail -f %F"
-keep
+nokeep
 ```
+
+**Nota:** Podeu indicar `nokeep` perquè si es produeix algun problema rebreu un informe de l'error amb el correu original adjunt.
 
 Creeu el directori `~/Mail` i després el fitxer `~/.procmailrc`:
 
