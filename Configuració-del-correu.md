@@ -68,9 +68,10 @@ if header :contains "X-Mailtoticket" "SUCCESS" {
    stop;
 }
 
-# Els comentaris de tiquets existents van directament al mailtoticket.
+# Els comentaris de tiquets existents van directament al mailtoticket
+# (la comparació amb octets facilita la combinació de codificacions diferents).
 if allof (
-  header :contains "Subject" "[Suport Unitat ",
+  header :contains :comparator "i;octet" "Subject" "[Suport Unitat ",
   not exists "X-Mailtoticket" 
 ) {
    fileinto "mailtoticket";
