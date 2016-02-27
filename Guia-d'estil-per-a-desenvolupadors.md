@@ -1,4 +1,4 @@
-# Versió Python
+# Versió de Python
 
 Mailtoticket està implementat en Python v2.7.
 
