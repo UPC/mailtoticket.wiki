@@ -12,4 +12,8 @@ A l'hora de codificar s'han de seguir les recomanacions descrites al document [P
 
 ## PyDev
 
-Si feu servir l'entorn de desenvolupament PyDev, podeu configurar-ho per formatar el codi seguint les regles del PEP8. Per fer-ho, aneu a la opció _Window -> Preferences_, i al panell esquerre aneu a l'apartat _PyDev -> Editor -> Code Style -> Formatter_ i activeu la casella etiquetada _Use autopep8.py for code formatting?_
+Si feu servir l'entorn de desenvolupament PyDev, podeu configurar-ho per formatar el codi seguint les regles del PEP8. Per fer-ho, aneu a la opció _Window -> Preferences_, i al panell esquerre aneu a l'apartat _PyDev -> Editor -> Code Style -> Formatter_ i activeu la casella etiquetada _«Use autopep8.py for code formatting?»_.
+
+En PyDev la drecera per formatar el codi del fitxer actual és Ctrl+f.
+
+Si voleu que PyDev formati el codi automàticament cada cop que guardeu el fitxer, aneu al menú _Window -> Preferences_, i al panell esquerre aneu a l'apartat _PyDev -> Editor -> Save Actions_ i marqueu la casella etiquetada _«Autoformat editor contents before saving?»_.
