@@ -1,7 +1,15 @@
+Aquest document recull les pràctiques que s'han de seguir si voleu contribuïr al codi de MailToTicket.
+
 # Versió de Python
 
-Mailtoticket està implementat en Python v2.7.
+MailToTicket està implementat en Python v2.7.
 
 # Guia d'estil del codi
 
 A l'hora de codificar s'han de seguir les recomanacions descrites al document [PEP8](https://www.python.org/dev/peps/pep-0008/).
+
+# Eines de desenvolupament
+
+## PyDev
+
+Si feu servir l'entorn de desenvolupament PyDev, podeu configurar-ho per formatar el codi seguint les regles del PEP8. Per fer-ho, aneu a la opció _Window -> Preferences_, i al panell esquerre aneu a l'apartat _PyDev -> Editor -> Code Style -> Formatter_ i activeu la casella etiquetada _Use autopep8.py for code formatting?_
