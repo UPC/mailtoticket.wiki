@@ -10,6 +10,27 @@ A l'hora de codificar s'han de seguir les recomanacions descrites al document [P
 
 # Eines de desenvolupament
 
+## Git
+
+Podeu configurar aquest *hook* de git per comprovar la sintaxi i els tests abans d'acceptar un *commit* al fitxer `.git/hooks/pre-commit`:
+
+```
+#!/bin/sh
+
+# Redirect output to stderr.
+exec 1>&2
+
+# fail on error
+set -e
+
+# include virtualenv in PATH
+PATH=$PWD/local/bin:$PATH
+
+# Check tests
+python -m compileall -f -x '/(local|.git)/' -q .
+python -m unittest discover
+```
+
 ## PyDev
 
 Si feu servir l'entorn de desenvolupament PyDev, podeu configurar-ho per formatar el codi seguint les regles del PEP8. Per fer-ho, aneu a la opció _Window -> Preferences_, i al panell esquerre aneu a l'apartat _PyDev -> Editor -> Code Style -> Formatter_ i activeu la casella etiquetada _«Use autopep8.py for code formatting?»_.
