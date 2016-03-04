@@ -12,24 +12,7 @@ A l'hora de codificar s'han de seguir les recomanacions descrites al document [P
 
 ## Git
 
-Podeu configurar aquest *hook* de git per comprovar la sintaxi i els tests abans d'acceptar un *commit* al fitxer `.git/hooks/pre-commit`:
-
-```
-#!/bin/sh
-
-# Redirect output to stderr.
-exec 1>&2
-
-# fail on error
-set -e
-
-# include virtualenv in PATH
-PATH=$PWD/local/bin:$PATH
-
-# Check tests
-python -m compileall -f -x '/(local|.git)/' -q .
-python -m unittest discover
-```
+Podeu configurar aquest *hook* de git per comprovar la sintaxi i els tests abans d'acceptar un *commit* al fitxer `.git/hooks/pre-commit` (vegeu l'exemple `pre-commit.sample` del repositori de codi).
 
 ## PyDev
 
