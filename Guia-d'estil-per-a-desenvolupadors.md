@@ -4,6 +4,11 @@ Aquest document recull les pràctiques que s'han de seguir si voleu contribuïr 
 
 MailToTicket està implementat en Python v2.7.
 
+A més dels requisits del propi codi del  projecte, també utilitza aquests paquets per les comprovacions de qualitat (les podeu instal·lar amb `pip`):
+
+*   pep8
+*   radon
+
 # Guia d'estil del codi
 
 A l'hora de codificar s'han de seguir les recomanacions descrites al document [PEP8](https://www.python.org/dev/peps/pep-0008/).
