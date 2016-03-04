@@ -1,3 +1,5 @@
+AVÍS: DOCUMENT EN CONSTRUCCIÓ!
+
 Aquest document explica com instal·lar i configurar l'entorn de desenvolupament PyDev si voleu fer contribucions al codi de MailToTicket i encara no teniu un IDE predilecte per desenvolupar en Python.
 
 El procediment descrit no presuposa cap coneixement previ sobre Eclipse ni PyDev.
@@ -15,7 +17,9 @@ Un cop baixat l'Eclipse, descomprimiu el _tarball_ en qualsevol subdirectori. En
 
 A partir d'ara ja podeu arrencar l'eclipse executant la comanda `~/soft/eclipse-pydev/eclipse`.
 
-Quan s'executa per primera vegada, l'Eclipse us demana que seleccioneu el _workspace_: un directori on guardarà els fitxers de projectes i altres configuracions.
+Quan s'executa per primera vegada, l'Eclipse us demana que seleccioneu el _workspace_: un directori on guardarà els fitxers de projectes i altres configuracions. Per exemple, `~/workspace-pydev` (si no existeix el directori, el crearà). També recomanem marcar la casella _Use this as the default and do not ask again_.
+
+Quan obriu Eclipse per primera vegada, us apareix una pestanya d'introducció, que podeu tancar per accedir al _workbench_ (l'espai de treball).
 
 ## (opcional) Crear un accés directe a l'escriptori
 
@@ -31,10 +35,25 @@ Si voleu un accés directe al vostre escriptori per obrir l'Eclipse, creeu al vo
 
 Observeu que haureu de modificar les rutes perquè apuntin al directori on hagueu descomprimit l'Eclipse.
 
+# Instal·lar el PyDev
+
+Ara cal instal·lar l'entorn PyDev, ja que Eclipse per defecte no incorpora utilitats per desenvolupar en Python.
+L'entorn PyDev, és un paquet que s'instal·la damunt de l'Eclipse i que afegeix suport per al llenguatge Python.
+
+Per instal·lar PyDev, amb l'Eclipse obert escollim el menú _Help_ -> _Eclipse Marketplace..._. Al camp de cerca escrivim _pydev_ i premem return. Quan apareguin els resultats, premem el botó _Install_ corresponent al PyDev.
+
+Durant la instal·lació haurem d'acceptar les llicències de PyDev, després haurem d'indicar a Eclipse que accepti els certificats de PyDev, i finalment ens demanarà reiniciar l'Eclipse.
+
+Un cop reiniciat l'Eclipse, ja tenim el PyDev instal·lat.
+
+## Importar MailToTicket com a projecte de PyDev
+
+Abans d'importar el projecte MailToTicket al PyDev, suposarem que tenim una còpia del repositori de MailToTicket en algun directori, per exemple `~/src/mailtoticket`, i que hem seguit les instruccions per configurar el `virtualenv` i instal·lar tots els mòduls de Python necessaris tal i com s'explica al fitxer [README.md](https://github.com/UPC/mailtoticket/blob/master/README.md) (`pip install -r requierements.txt`, etc.).
+
 # Desinstal·lar
 
 Si alguna vegada voleu desinstal·lar el PyDev, haureu d'esborrar:
 
 * El directori on heu instal·lat l'Eclipse (per exemple, `~/soft/eclipse-pydev`).
-* El _workspace_ (per exemple, `~/workspace-pydev`).
+* El directori _workspace_ (per exemple, `~/workspace-pydev`).
 * La icona d'accés directe a l'escriptori (el fitxer `.desktop`, si l'heu creat).
