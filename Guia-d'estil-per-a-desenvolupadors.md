@@ -31,5 +31,10 @@ Si voleu que PyDev formati el codi automàticament cada cop que guardeu el fitxe
 
 Us caldrà tenir instal·lat el paquet `jq` del sistema:
 
-*   Obtenir els resultats per un fitxer: `radon cc --codeclimate filtres/nou.py | jq .`
-*   Veure l'explicació de la puntuació: `echo -e $(radon cc --codeclimate filtres/nou.py | jq .content.body)`
+*   Obtenir els resultats per un fitxer:
+
+        radon cc --codeclimate filtres/nou.py | jq .
+
+*   Veure l'explicació de la puntuació:
+
+        echo -e $(radon cc --codeclimate filtres/nou.py | jq .content.body)
