@@ -26,3 +26,10 @@ Si feu servir l'entorn de desenvolupament PyDev, podeu configurar-ho per formata
 En PyDev la drecera per formatar el codi del fitxer actual és Ctrl+f.
 
 Si voleu que PyDev formati el codi automàticament cada cop que guardeu el fitxer, aneu al menú _Window -> Preferences_, i al panell esquerre aneu a l'apartat _PyDev -> Editor -> Save Actions_ i marqueu la casella etiquetada _«Autoformat editor contents before saving?»_.
+
+## CodeClimate ##
+
+Us caldrà tenir instal·lat el paquet `jq` del sistema:
+
+*   Obtenir els resultats per un fitxer: `radon cc --codeclimate filtres/nou.py | jq .`
+*   Veure l'explicació de la puntuació: `echo -e $(radon cc --codeclimate filtres/nou.py | jq .content.body)`
