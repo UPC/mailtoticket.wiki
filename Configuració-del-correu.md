@@ -50,7 +50,7 @@ to "| /usr/bin/dmail +nsmail/$NOPROCESADO"
 
 # Configuració via IMAP
 
-**Nota:** Aquest exemple utilitza `sieveshell` per configurar els filtres IMAP (podeu fer-ho amb el correu web de la UPC, si ho preferiu), `fetchmail` per llegir el correu IMAP i `procmail` per processar-lo.
+**Nota:** Aquest exemple utilitza `sieveshell` per configurar els filtres IMAP (podeu fer-ho amb el correu web de la UPC, si ho preferiu) i `fetchmail` per llegir el correu IMAP.
 
 Configureu un filtre al servidor IMAP amb `sieveshell` perquè mogui les respostes dels tiquets a la carpeta _mailtoticket_ i els processats a la carpeta _processed_:
 
@@ -89,32 +89,14 @@ poll imap.upc.edu proto imap:
 username  "suport.tic.unitat"
 password  "contrasenya"
 folder    "mailtoticket"
-mda       "/usr/bin/procmail -f %F"
+mda       "$HOME/mailtoticket/local/bin/python $HOME/mailtoticket/mailtoticket.py >/dev/null"
 ssl
 nokeep
 ```
 
 **Nota:** Podeu indicar `nokeep` perquè si es produeix algun problema rebreu un informe de l'error amb el correu original adjunt.
 
-Creeu el directori `~/Mail` i després el fitxer `~/.procmailrc`:
-
-```
-MAILDIR=$HOME/Mail
-LOGFILE=.procmail.log
-LOGABSTRACT=all
-VERBOSE=yes
-
-# Processem els correus de la bustia mailtoticket
-:0
-* !^x-mailtoticket: .*
-| sh $HOME/mailtoticket/mailtoticket.sh
-
-# No hauria d'arribar res per aqui, vegeu el fitxer ~/Mail/mailtoticket
-:0
-mailtoticket
-```
-
-Afegiu aquestes línies al `crontab` de l'usuari perquè s'executi el fetchmail cada 5 minuts:
+Afegiu aquestes línies al `crontab` de l'usuari perquè s'executi el fetchmail cada 5 minuts (o executeu-lo en mode dimoni):
 
 ```
 MAILTO=mailtoticket@unitat.upc.edu
