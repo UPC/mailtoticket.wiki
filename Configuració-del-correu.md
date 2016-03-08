@@ -85,11 +85,12 @@ Creeu el fitxer `~/.fetchmailrc`:
 
 ```
 poll imap.upc.edu proto imap:
-ssl
+
 username  "suport.tic.unitat"
 password  "contrasenya"
 folder    "mailtoticket"
 mda       "/usr/bin/procmail -f %F"
+ssl
 nokeep
 ```
 
