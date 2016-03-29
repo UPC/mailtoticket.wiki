@@ -27,6 +27,10 @@ En PyDev la drecera per formatar el codi del fitxer actual és Ctrl+f.
 
 Si voleu que PyDev formati el codi automàticament cada cop que guardeu el fitxer, aneu al menú _Window -> Preferences_, i al panell esquerre aneu a l'apartat _PyDev -> Editor -> Save Actions_ i marqueu la casella etiquetada _«Autoformat editor contents before saving?»_.
 
+## Travis ##
+
+El Travis utilitza contenidors amb recursos limitats que de vegades poden donar maldecaps. Per investigar com [depurar](https://docs.travis-ci.com/user/common-build-problems/#Troubleshooting-Locally-in-a-Docker-Image) aquests problemes es poden utilitzar les imatges de Docker al vostre ordinador.
+
 ## CodeClimate ##
 
 Us caldrà tenir instal·lat el paquet `jq` del sistema:
