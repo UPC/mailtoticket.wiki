@@ -38,4 +38,5 @@
   * Què passa si es menja un text que no s’hauria de menjar?
   * Error "El codi d'unitat d'aquesta persona no correspon a cap client”
 * Receptes i casos d'ús
-  * Fer que un mail s'afegeixi com a comentari a un ticket en concret
+  * Com fer que un mail s'afegeixi com a comentari a un ticket en concret
+  * Com desactivar l'enviament de mails de creació de ticket al solicitant
