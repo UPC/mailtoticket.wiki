@@ -14,18 +14,18 @@
   * Configuració de la bústia
 * Configuració avançada
   * Configuració del criteris de tractament de tickets
-  * Expressions regulars dels “reply” i dels tickets privats
-  * Com permetre tickets d’usuaris externs
-  * Com configurar mailtoticket per permetre reobrir tickets
+    * Expressions regulars dels “reply” i dels tickets privats
+    * Com permetre tickets d’usuaris externs
+    * Com configurar mailtoticket per permetre reobrir tickets
   * Classificació automàtica dels tickets
-  * Com gestionar una bústia amb més d’una adreça associada
-  * Com classificar els mails en funció d’una paraula clau
-  * Com classificar els mails en equips segons la persona que redirigeix el mail
+    * Com gestionar una bústia amb més d’una adreça associada
+    * Com classificar els mails en funció d’una paraula clau
+    * Com classificar els mails en equips segons la persona que redirigeix el mail
   * Filtrat de mails i attachments
-  * Fer que no tracti un determinat attachment
-  * Per nom
-  * Per contingut
-  * Fer que no tracti els mails que venen d’un determinat origen
+    * Fer que no tracti un determinat attachment
+      * Per nom
+      * Per contingut
+    * Fer que no tracti els mails que venen d’un determinat origen
   * Neteja del mail
   * Assignació automàtica de la data de resolució
   * Logging i notificació dels errors
