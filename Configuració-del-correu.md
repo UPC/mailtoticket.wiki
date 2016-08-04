@@ -70,7 +70,7 @@ if header :contains "X-Mailtoticket" "SUCCESS" {
 
 # Els comentaris de tiquets existents van directament al mailtoticket
 if allof (
-  header :regex "In-Reply-To" ".*-tiquet-id-[0-9]+@gn6",
+  header :regex ["In-Reply-To", "References"] ".*-tiquet-id-[0-9]+@gn6",
   not exists "X-Mailtoticket" 
 ) {
    fileinto "mailtoticket";
