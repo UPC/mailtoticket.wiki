@@ -26,7 +26,7 @@ git checkout tags/v2.0.0 -b v2.0.0
 pip install -r requirements.txt
 ```
 
-- Actualitzeu el fitxer de configuració, afegint el paràmetre `identitat_digital_apikey` al(s) vostres fitxer(s) de configuració de MailToTicket (per exemple, `settings_default.py`):
+- Actualitzeu la configuració de MailToTicket, afegint el paràmetre `identitat_digital_apikey` al(s) vostres fitxer(s) de configuració (per exemple, `settings_default.py`):
 ```json
 "identitat_digital_apikey": "...la-vostra-api-key...",
 ```
