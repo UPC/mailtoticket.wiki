@@ -11,7 +11,7 @@ que ja tingueu per a un altre servei.
 
 ## Procediment d'actualització
 
-- Atureu l'execució de la vostra instància de MailToTicket (per exemple, si ho teniu en un _cron job_, comenteu la línia corresponent).
+- Atureu l'execució de la vostra instància de MailToTicket (per exemple, si ho teniu en un _cron job_, comenteu la línia corresponent al _crontab_).
 
 - Feu una còpia de seguretat de la vostra configuració de MailToTicket (per exemple, fitxer `settings_default.py`).
 
