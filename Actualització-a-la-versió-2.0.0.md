@@ -21,12 +21,12 @@ git fetch --all --tags
 git checkout tags/v2.0.0 -b v2.0.0 
 ```
 
-- Actualitzar les dependències:
+- Actualitzeu les dependències:
 ```bash
 pip install -r requirements.txt
 ```
 
-- Actualitzar el fitxer de configuració, afegint el paràmetre `identitat_digital_apikey` al(s) vostres fitxer(s) de configuració de MailToTicket (per exemple, `settings_default.py`):
+- Actualitzeu el fitxer de configuració, afegint el paràmetre `identitat_digital_apikey` al(s) vostres fitxer(s) de configuració de MailToTicket (per exemple, `settings_default.py`):
 ```json
 "identitat_digital_apikey": "...la-vostra-api-key...",
 ```
