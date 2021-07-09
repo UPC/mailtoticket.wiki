@@ -1,4 +1,5 @@
 1. Integreu els canvis desitjats a master.
+1. Actualitzeu el fitxer `CHANGELOG.md` amb els canvis introduïts des de la versió anterior.
 1. Etiqueteu master amb una anotació i preferiblement amb signatura OpenPGP:
    ```
    git checkout master
