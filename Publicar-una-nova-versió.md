@@ -2,7 +2,7 @@
 1. Etiqueteu master amb una anotació i preferiblement amb signatura OpenPGP:
    ```
    git checkout master
-   git pull --ff-only master
+   git pull --ff-only origin master
    git tag -sam "Release v1.2.3" v1.2.3
    git push --tags
    ```
