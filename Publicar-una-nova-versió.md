@@ -10,7 +10,7 @@
 1. Creeu un [nou release](https://github.com/UPC/mailtoticket/releases/new)
    1. Trieu l'etiqueta que heu creat.
    1. Poseu un títol al _release_.
-   1. Feu un breu resum dels canvis introduïts (podeu fer-vos-en una idea amb `git diff v1.2.2 v1.2.3`) i expliqueu si afecten els usuaris existents.
+   1. Feu un breu resum dels canvis introduïts (podeu fer-vos-en una idea amb `git log --oneline v1.2.2..v1.2.3`) i expliqueu si afecten els usuaris existents.
 1. Envieu un correu a la llista anunciant la nova versió i l'enllaç. [Per exemple](https://mylist.upc.edu/wws/arc/comunitat.mailtoticket/2020-10/msg00000.html):
    ```
    Hola tiquetaires,
