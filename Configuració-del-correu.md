@@ -101,3 +101,22 @@ Afegiu aquestes línies al `crontab` de l'usuari perquè s'executi el fetchmail 
 MAILTO=mailtoticket@unitat.upc.edu
 */5 * * * * /usr/bin/fetchmail --silent
 ```
+
+# Configuració IMAP amb Gmail
+
+Amb Gmail ja no es pot utilitzar l'usuari i contrasenya del compte de Google per accedir al correu.
+Abans existia la possibilitat d'activar l'ús d'aplicacions menys segures però aquesta característica ja no hi és.
+
+Per tal d'accedir via IMAP a la bústia de Gmail es poden utilitzar els mecanismes següents:
+
+## Autenticació amb contrasenya d'aplicació
+
+Si hom activa l'autenticació en 2 passes al compte de Google, aleshores s'activa la possibilitat de generar contrasenyes d'aplicació. Amb una d'aquestes contrasenyes, ja es pot accedir a la bústia IMAP de Gmail amb fetchmail, encara que no tingui suport per OAuth2.
+
+Cal anar amb compte perquè si canvia la contrasenya del compte de Google, les contrasenyes d'aplicació s'eliminen i cal tornar-les a generar.
+
+## Autenticació via OAuth2
+
+Es tracta d'un mecanisme molt similar al del fetchmail però pensat per a entorns en què el fetchmail no tingui suport d'OAuth2:
+
+https://gitlab.upc.edu/mailtoticket/fetchgmail
