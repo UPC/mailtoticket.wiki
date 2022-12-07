@@ -7,6 +7,7 @@
     * Accés al webservice «GESTIOIDENTITAT - Persones»
     * Accés al webservice «GN6 - GestioTiquets»
     * Accés a la instància GN6 via SOA
+    * API key per al nou servei de Gestió d'Identitat UPC
   * Configurar plantilles
   * Configurar la instància de GN6 a Mailtoticket
     * Configuració bàsica: usuaris SOA, domini i equip resolutor
