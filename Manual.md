@@ -5,7 +5,7 @@
 * Configuració bàsica
   * Requisits previs
     * ~Accés al webservice «GESTIOIDENTITAT - Persones»~ (obsolet)
-    * API key per al nou servei de Gestió d'Identitat UPC (a partir de la v2.0.0)
+    * API key per al nou servei de Gestió d'Identitat UPC (necessari per a MailToTicket >= 2.0.0)
     * Accés al webservice «GN6 - GestioTiquets»
     * Accés a la instància GN6 via SOA
   * Configurar plantilles
